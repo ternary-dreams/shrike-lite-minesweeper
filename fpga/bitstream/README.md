@@ -1,0 +1,1 @@
+Place the synthesized `minesweeper_lfsr.bin` bitstream here (or let `.\host\deploy.ps1` copy `fpga\ffpga\build\bitstream\FPGA_bitstream_MCU.bin` here automatically after running **Generate Bitstream** in Renesas Go Configure Software Hub).

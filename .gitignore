@@ -1,0 +1,23 @@
+# Build outputs
+build/
+*.uf2
+*.elf
+*.bin
+!fpga/bitstream/*.bin
+*.hex
+*.map
+*.dis
+
+# FPGA synthesis / simulation artifacts
+*.vcd
+*.fst
+*.vvp
+*.log
+*.rpt
+fpga/build/
+fpga/ffpga/build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
